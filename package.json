@@ -1,0 +1,25 @@
+{
+  "name": "reanimated-reload-repro",
+  "private": true,
+  "version": "1.0.0",
+  "main": "index.ts",
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "android:release": "expo run:android --variant release --no-bundler",
+    "ios:release": "expo run:ios --configuration Release --no-bundler",
+    "measure": "scripts/measure.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "59.0.4",
+    "expo-file-system": "59.0.3",
+    "react": "19.3.0",
+    "react-native": "0.89.1",
+    "react-native-reanimated": "4.8.1",
+    "react-native-worklets": "0.14.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,10 @@
+cycle,pid,phys_footprint_mb,malloc_kb,OperationsLoop,UpdatesRegistryManager,CSSTransitionsRegistry,CSSAnimationsRegistry,ViewStylesRepository,ReanimatedModuleProxy,REANodesManager,IOSUIScheduler,CADisplayLink,CSSTransition,CSSAnimation,RuntimeScheduler,EXAppContext,HermesRuntime
+0,87275,25.8,8655,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+1,87275,24.3,8660,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+2,87275,24.1,8678,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+3,87275,24.0,8683,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+4,87275,24.0,8699,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+5,87275,24.0,8704,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+6,87275,24.8,8715,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+7,87275,28.2,8721,1,1,1,1,1,1,1,1,3,0,0,1,1,2
+8,87275,26.5,8733,1,1,1,1,1,1,1,1,3,0,0,1,1,2

@@ -1,0 +1,14 @@
+node_modules/
+.expo/
+android/
+ios/
+dist/
+*.log
+
+# Raw `heap` outputs (large; the CSVs in results/ are counted from them)
+results/heap/
+
+# Drafts for the upstream issue and PR, not part of the repro
+reanimated-issue.md
+fix.patch
+pr-description.md

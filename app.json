@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "reanimated-reload",
+    "slug": "reanimated-reload",
+    "version": "1.0.0",
+    "scheme": "reanimatedreload",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.example.reanimatedreload"
+    },
+    "android": {
+      "package": "com.example.reanimatedreload"
+    }
+  }
+}
